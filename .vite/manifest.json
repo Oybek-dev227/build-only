@@ -1,0 +1,46 @@
+{
+  "index.html": {
+    "file": "js/index.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/pages/index.ts"
+    ],
+    "assets": [
+      "assets/logo.svg",
+      "assets/english.svg",
+      "assets/russian.svg",
+      "assets/uzbek.svg"
+    ]
+  },
+  "src/assets/svg/flags/english.svg": {
+    "file": "assets/english.svg",
+    "src": "src/assets/svg/flags/english.svg"
+  },
+  "src/assets/svg/flags/russian.svg": {
+    "file": "assets/russian.svg",
+    "src": "src/assets/svg/flags/russian.svg"
+  },
+  "src/assets/svg/flags/uzbek.svg": {
+    "file": "assets/uzbek.svg",
+    "src": "src/assets/svg/flags/uzbek.svg"
+  },
+  "src/assets/svg/logos/darkLogo.svg": {
+    "file": "assets/darkLogo.svg",
+    "src": "src/assets/svg/logos/darkLogo.svg"
+  },
+  "src/assets/svg/logos/logo.svg": {
+    "file": "assets/logo.svg",
+    "src": "src/assets/svg/logos/logo.svg"
+  },
+  "src/pages/index.ts": {
+    "file": "js/index2.js",
+    "name": "index",
+    "src": "src/pages/index.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  }
+}
